@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id="favicon" rel ="icon" href="Favicon/favicon.png">
+    <link rel="stylesheet" href="external.css">
+    <!-- <link rel="stylesheet" href="external.css"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Mea+Culpa&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+
+    <title>Act IV</title>
+</head>
+<body>
+    <nav id="topnav">
+        <ul>
+            <li><a href='index.html'>Home</a></li>
+            <li><a href='acti.html'>Act I</a></li>
+            <li><a href='actii.html'>Act II</a></li>
+            <li><a href='actiii'>Act III</a></li>
+            <li><a href='activ.html'>Act IV</a></li>
+            <li><a href='actv.html'>Act V</a></li>
+            <li><a href='analysis.html'>Analysis</a></li>
+        </ul>
+    </nav>
+
+    
+    <div id="container">
+        <header id="pageheader">
+            <h1>Act IV</h1>
+        </header>
+        <div id="wrapper">
+            <div id="media">
+                <div id="hamburger-menu"></div>
+                <div id="logo"></div>
+
+                <div id="modalmenu">
+                    <img src="Images/closex.png" alt="Close" id="closex">
+                    <nav>
+
+                    <a href='index.html'>Home</a>
+                    <a href='acti.html'>Act I</a>
+                    <a href='actii.html'>Act II</a>
+                    <a href='actiii.html'>Act III</a>
+                    <a href='activ.html'>Act IV</a>
+                    <a href='actv.html'>Act V</a>
+                    <a href='analysis.html'>Analysis</a>
+                    </nav>
+                </div>
+                
+            </div>
+
+            <main>
+
+                <h3>Act IV</h3>
+                <blockquote>
+                    <ul>
+                        <li>
+                            "Be bloody, bold, and resolute; laugh to scorn / The power of man, for none of woman born / Shall harm Macbeth" (4.1.81-83)
+                        </li>
+
+                        <li>
+                            "Macbeth shall never vanquished be until / Great Birnam wood to high Dunsinane hill / Shall come against him" (4.1.92-94).
+                        </li>
+
+                    </ul>
+                </blockquote>
+
+                    <p>
+                        Macbeth looks for the witches who give him more warning. Macbeth will be safe until a local wood, Birnam Wood, marches into battle against him; he shouldn’t fear anyone born of a woman. The witches reinforced the prophecy of Scotland’s succession to Banquo’s descendants. This unleashes Macbeth in a reign of violence, murdering Macduff’s family. Macduff flees to England, seeking Malcolm, persuading him to lead an army against Macbeth.  
+
+                    </p>
+
+
+                    <ul>
+                        "Double, double toil and trouble" (4.1.10)
+                    </ul>
+            </main>
+
+            <section id="sectionone" class="cards"><a href='acti.html'>Act I </a></section>
+            <section id="sectiontwo" class="cards"><a href='actii.html'>Act II</a></section>
+            <section id="sectionthree" class="cards"><a href='actiii.html'> Act III </a></section>
+            <section id="sectionfour" class="cards"><a href='activ.html'> Act IV </a></section>
+            <section id="sectionfive" class="cards"><a href='actv.html'> Act V</a></section>
+            <section id="sectionsix" class="cards"><a href='analysis.html'> Analysis </a></section>
+
+            <div id="pagefooter" ><a href='https://myshakespeare.com/macbeth/act-1-scene-1'> myshakespeare </a></div>
+            <footer id="subfooter"> © Karen Flores</footer>
+
+
+
+            <script>
+                document.addEventListener("DOMContentLoaded", function() {
+                const hamburgerMenu = document.querySelector("#hamburger-menu");
+                const modalMenu = document.querySelector("#modalmenu");
+                const closeX = document.querySelector("#closex");
+
+                // Open modal when clicking hamburger menu
+                hamburgerMenu.addEventListener("click", function() {
+                    modalMenu.style.display = "block";
+                });
+
+                // Close modal when clicking the "X"
+                closeX.addEventListener("click", function() {
+                    modalMenu.style.display = "none";
+                });
+
+                // Close modal if clicking outside menu
+                window.addEventListener("click", function(event) {
+                    if (event.target === modalMenu) {
+                        modalMenu.style.display = "none";
+                    }
+                });
+            });
+
+            </script>
+        </div>
+    </div>
+</body>
+</html>
